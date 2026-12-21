@@ -5,6 +5,8 @@ import mongoose from 'mongoose';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import api from './routes/api.js';
+import dns from 'dns';
+dns.setServers(['8.8.8.8', '1.1.1.1']);
 
 const app = express();
 app.use(cors());

@@ -2,6 +2,8 @@ import 'dotenv/config';
 import mongoose from 'mongoose';
 import Service from './models/Service.js';
 import Review from './models/Review.js';
+import dns from 'dns';
+dns.setServers(['8.8.8.8', '1.1.1.1']);
 
 // NOTE: services aur rates ko salon ki asli list se badal lena (neeche edit karein, phir `npm run seed`).
 const services = [
